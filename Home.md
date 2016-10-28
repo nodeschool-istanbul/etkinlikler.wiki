@@ -1,1 +1,1 @@
-[xxx](asada)
+[Etkinliklere Hazırlık](etkinlik-hazirligi)
